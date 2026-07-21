@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const NavLink = (
     {
         text,
@@ -7,9 +9,9 @@ const NavLink = (
 )=>{
     return (
         <li>
-            <a href={href} className={["navlink", ...classNames].join(' ')} >
+            <Link to={href} className={["navlink", ...classNames].join(' ')} >
                 {text}
-            </a>
+            </Link>
         </li>
     );
 };

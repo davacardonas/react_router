@@ -1,9 +1,11 @@
 import NavLink from "./NavLinks";
+import SearchBar from "../search/SearchBar";
+
 const Nav = ({
     links
 })=>{
     return (
-        <nav>
+        <nav className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
           <ul>
             { (links ?? []).map((o)=> {
                 return (<NavLink
@@ -13,6 +15,7 @@ const Nav = ({
                     classNames={o.classNames ?? []} />);
             }) }
           </ul>
+          <SearchBar />
         </nav>
     );
 }
